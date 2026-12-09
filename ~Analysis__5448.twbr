@@ -5422,7 +5422,7 @@
             <view>
               <breakdown value='auto' />
             </view>
-            <mark class='Line' />
+            <mark class='Bar' />
             <mark-sizing mark-sizing-setting='marks-scaling-off' />
             <encodings>
               <lod column='[federated.0dzjwdn1t1iba61cw82e61umw6be].[none:DECI - decile (10 groups) (copy)_383368925142106112:ok]' />
@@ -5438,7 +5438,7 @@
             <view>
               <breakdown value='auto' />
             </view>
-            <mark class='Line' />
+            <mark class='Bar' />
             <mark-sizing mark-sizing-setting='marks-scaling-off' />
             <encodings>
               <text column='[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:Calculation_633318704116600837:qk]' />
@@ -5457,7 +5457,7 @@
             <view>
               <breakdown value='auto' />
             </view>
-            <mark class='Line' />
+            <mark class='Bar' />
             <mark-sizing mark-sizing-setting='marks-scaling-off' />
             <encodings>
               <text column='[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:Prop Of Benes with CRs ctr level (copy)_372109925815971841:qk]' />
@@ -6050,7 +6050,7 @@
             <view>
               <breakdown value='auto' />
             </view>
-            <mark class='Circle' />
+            <mark class='Bar' />
             <mark-sizing mark-sizing-setting='marks-scaling-off' />
             <encodings>
               <lod column='[federated.0dzjwdn1t1iba61cw82e61umw6be].[none:Calculation_633318704114622467:ok]' />
@@ -6067,7 +6067,7 @@
             <view>
               <breakdown value='auto' />
             </view>
-            <mark class='Circle' />
+            <mark class='Bar' />
             <mark-sizing mark-sizing-setting='marks-scaling-off' />
             <encodings>
               <text column='[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:Calculation_633318704116600837:qk]' />
@@ -6085,7 +6085,7 @@
             <view>
               <breakdown value='auto' />
             </view>
-            <mark class='Circle' />
+            <mark class='Bar' />
             <mark-sizing mark-sizing-setting='marks-scaling-off' />
             <encodings>
               <text column='[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:Prop Of Benes with CRs ctr level (copy)_372109925815971841:qk]' />

@@ -331,10 +331,10 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <polyline fill="none" vector-effect="none" points="76,296 81,296 " />
-<polyline fill="none" vector-effect="none" points="76,232 81,232 " />
-<polyline fill="none" vector-effect="none" points="76,168 81,168 " />
-<polyline fill="none" vector-effect="none" points="76,104 81,104 " />
-<polyline fill="none" vector-effect="none" points="76,40 81,40 " />
+<polyline fill="none" vector-effect="none" points="76,234 81,234 " />
+<polyline fill="none" vector-effect="none" points="76,171 81,171 " />
+<polyline fill="none" vector-effect="none" points="76,109 81,109 " />
+<polyline fill="none" vector-effect="none" points="76,47 81,47 " />
 </g>
 </g>
 
@@ -353,7 +353,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#666666" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,332)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#666666" fill-opacity="1" stroke="none" xml:space="preserve" x="33.3281" y="236" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#666666" fill-opacity="1" stroke="none" xml:space="preserve" x="33.3281" y="238" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >10.00%</text>
 </g>
 </g>
@@ -363,7 +363,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#666666" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,332)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#666666" fill-opacity="1" stroke="none" xml:space="preserve" x="33.3281" y="172" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#666666" fill-opacity="1" stroke="none" xml:space="preserve" x="33.3281" y="175" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >20.00%</text>
 </g>
 </g>
@@ -373,7 +373,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#666666" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,332)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#666666" fill-opacity="1" stroke="none" xml:space="preserve" x="33.3281" y="108" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#666666" fill-opacity="1" stroke="none" xml:space="preserve" x="33.3281" y="113" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >30.00%</text>
 </g>
 </g>
@@ -383,7 +383,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#666666" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,332)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#666666" fill-opacity="1" stroke="none" xml:space="preserve" x="33.3281" y="44" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#666666" fill-opacity="1" stroke="none" xml:space="preserve" x="33.3281" y="51" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >40.00%</text>
 </g>
 </g>
@@ -717,10 +717,10 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#f2f2f2" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<polyline fill="none" vector-effect="none" points="0,529 994,529 " />
-<polyline fill="none" vector-effect="none" points="0,465 994,465 " />
-<polyline fill="none" vector-effect="none" points="0,401 994,401 " />
-<polyline fill="none" vector-effect="none" points="0,337 994,337 " />
+<polyline fill="none" vector-effect="none" points="0,531 994,531 " />
+<polyline fill="none" vector-effect="none" points="0,468 994,468 " />
+<polyline fill="none" vector-effect="none" points="0,406 994,406 " />
+<polyline fill="none" vector-effect="none" points="0,344 994,344 " />
 </g>
 </g>
 
@@ -1068,7 +1068,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#4e79a7" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="944.8" cy="40.0742" r="9.38536" />
+<rect x="929" y="40" width="31" height="315"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip51)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="929" y="40" width="31" height="315"/>
 </g>
 </g>
 
@@ -1077,7 +1086,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#4e79a7" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="845.4" cy="28.2486" r="9.38536" />
+<rect x="829" y="28" width="31" height="327"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip51)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="829" y="28" width="31" height="327"/>
 </g>
 </g>
 
@@ -1086,7 +1104,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#4e79a7" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="746" cy="34.377" r="9.38536" />
+<rect x="730" y="34" width="31" height="321"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip51)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="730" y="34" width="31" height="321"/>
 </g>
 </g>
 
@@ -1095,7 +1122,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#4e79a7" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="646.6" cy="55.2348" r="9.38536" />
+<rect x="631" y="55" width="31" height="300"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip51)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="631" y="55" width="31" height="300"/>
 </g>
 </g>
 
@@ -1104,7 +1140,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#4e79a7" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="547.2" cy="36.6062" r="9.38536" />
+<rect x="531" y="36" width="31" height="319"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip51)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="531" y="36" width="31" height="319"/>
 </g>
 </g>
 
@@ -1113,7 +1158,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#4e79a7" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="447.8" cy="71.9157" r="9.38536" />
+<rect x="432" y="71" width="31" height="284"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip51)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="432" y="71" width="31" height="284"/>
 </g>
 </g>
 
@@ -1122,7 +1176,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#4e79a7" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="348.4" cy="95.3115" r="9.38536" />
+<rect x="332" y="95" width="31" height="260"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip51)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="332" y="95" width="31" height="260"/>
 </g>
 </g>
 
@@ -1131,7 +1194,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#4e79a7" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="249" cy="117.39" r="9.38536" />
+<rect x="233" y="117" width="31" height="238"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip51)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="233" y="117" width="31" height="238"/>
 </g>
 </g>
 
@@ -1140,7 +1212,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#4e79a7" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="149.6" cy="120.763" r="9.38536" />
+<rect x="134" y="120" width="31" height="235"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip51)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="134" y="120" width="31" height="235"/>
 </g>
 </g>
 
@@ -1149,7 +1230,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#4e79a7" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="50.2" cy="194.19" r="9.38536" />
+<rect x="34" y="194" width="31" height="161"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip51)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="34" y="194" width="31" height="161"/>
 </g>
 </g>
 
@@ -1158,7 +1248,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 </clipPath>
 <g  clip-path="url(#clip52)" 
 >
-<g fill="#4e79a7" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1169,7 +1259,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 </clipPath>
 <g  clip-path="url(#clip53)" 
 >
-<g fill="#4e79a7" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1180,7 +1270,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#d3b348" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="944.8" cy="366.163" r="9.38536" />
+<rect x="929" y="372" width="31" height="221"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip53)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="929" y="372" width="31" height="221"/>
 </g>
 </g>
 
@@ -1189,7 +1288,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#d3b348" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="845.4" cy="350.974" r="9.38536" />
+<rect x="829" y="357" width="31" height="236"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip53)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="829" y="357" width="31" height="236"/>
 </g>
 </g>
 
@@ -1198,7 +1306,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#d3b348" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="746" cy="349.032" r="9.38536" />
+<rect x="730" y="355" width="31" height="238"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip53)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="730" y="355" width="31" height="238"/>
 </g>
 </g>
 
@@ -1207,7 +1324,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#d3b348" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="646.6" cy="320.534" r="9.38536" />
+<rect x="631" y="327" width="31" height="266"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip53)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="631" y="327" width="31" height="266"/>
 </g>
 </g>
 
@@ -1216,7 +1342,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#d3b348" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="547.2" cy="337.131" r="9.38536" />
+<rect x="531" y="343" width="31" height="250"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip53)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="531" y="343" width="31" height="250"/>
 </g>
 </g>
 
@@ -1225,7 +1360,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#d3b348" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="447.8" cy="345.484" r="9.38536" />
+<rect x="432" y="352" width="31" height="241"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip53)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="432" y="352" width="31" height="241"/>
 </g>
 </g>
 
@@ -1234,7 +1378,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#d3b348" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="348.4" cy="343.716" r="9.38536" />
+<rect x="332" y="350" width="31" height="243"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip53)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="332" y="350" width="31" height="243"/>
 </g>
 </g>
 
@@ -1243,7 +1396,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#d3b348" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="249" cy="354.75" r="9.38536" />
+<rect x="233" y="361" width="31" height="232"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip53)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="233" y="361" width="31" height="232"/>
 </g>
 </g>
 
@@ -1252,7 +1414,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#d3b348" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="149.6" cy="367.337" r="9.38536" />
+<rect x="134" y="373" width="31" height="220"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip53)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="134" y="373" width="31" height="220"/>
 </g>
 </g>
 
@@ -1261,7 +1432,16 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="#d3b348" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<circle cx="50.2" cy="417.672" r="9.38536" />
+<rect x="34" y="422" width="31" height="171"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip53)" 
+>
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="34" y="422" width="31" height="171"/>
 </g>
 </g>
 
@@ -1270,7 +1450,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 </clipPath>
 <g  clip-path="url(#clip54)" 
 >
-<g fill="#d3b348" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1281,7 +1461,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 </clipPath>
 <g  clip-path="url(#clip55)" 
 >
-<g fill="#d3b348" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,81,35)"
+<g fill="none" stroke="#d4d4d4" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1292,7 +1472,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="27" y="218" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="27" y="188" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >27.76%</text>
 </g>
 </g>
@@ -1302,7 +1482,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="127" y="145" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="127" y="114" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >40.38%</text>
 </g>
 </g>
@@ -1312,7 +1492,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="226" y="141" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="226" y="111" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >40.96%</text>
 </g>
 </g>
@@ -1322,7 +1502,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="325" y="119" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="325" y="89" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >44.75%</text>
 </g>
 </g>
@@ -1332,7 +1512,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="425" y="96" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="425" y="65" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >48.77%</text>
 </g>
 </g>
@@ -1342,7 +1522,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="524" y="60" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="524" y="30" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >54.84%</text>
 </g>
 </g>
@@ -1352,7 +1532,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="624" y="79" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="624" y="49" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >51.64%</text>
 </g>
 </g>
@@ -1362,7 +1542,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="723" y="58" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="723" y="28" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >55.23%</text>
 </g>
 </g>
@@ -1372,7 +1552,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="822" y="52" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="822" y="22" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >56.28%</text>
 </g>
 </g>
@@ -1382,7 +1562,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="922" y="64" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="922" y="34" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >54.25%</text>
 </g>
 </g>
@@ -1414,7 +1594,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="27" y="442" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="27" y="416" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >27.49%</text>
 </g>
 </g>
@@ -1424,7 +1604,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="127" y="391" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="127" y="367" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >35.36%</text>
 </g>
 </g>
@@ -1434,7 +1614,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="226" y="379" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="226" y="355" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >37.33%</text>
 </g>
 </g>
@@ -1444,7 +1624,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="325" y="368" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="325" y="344" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >39.05%</text>
 </g>
 </g>
@@ -1454,7 +1634,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="425" y="369" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="425" y="346" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >38.78%</text>
 </g>
 </g>
@@ -1464,7 +1644,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="524" y="361" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="524" y="337" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >40.08%</text>
 </g>
 </g>
@@ -1474,7 +1654,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="624" y="344" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="624" y="321" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >42.68%</text>
 </g>
 </g>
@@ -1484,7 +1664,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="723" y="373" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="723" y="349" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >38.22%</text>
 </g>
 </g>
@@ -1494,7 +1674,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="822" y="375" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="822" y="351" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >37.92%</text>
 </g>
 </g>
@@ -1504,7 +1684,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,81,35)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="922" y="390" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="922" y="366" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >35.54%</text>
 </g>
 </g>
