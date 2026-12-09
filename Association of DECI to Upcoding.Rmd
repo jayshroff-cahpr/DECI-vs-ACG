@@ -1,0 +1,32 @@
+---
+title: "Untitled"
+output: html_document
+date: "2026-05-29"
+---
+
+```{r libraries, echo = F, message = F, warning = F}
+library(haven)
+library(sqldf)
+library(dplyr)
+library(ggplot2)
+library(fixest)
+library(stringr)
+library(flextable)
+library(gtsummary)
+```
+
+```{r}
+df <- readxl::read_xlsx("P:/avma2/j10s/Association between DECI & Upcoding/v24_Final_Contract_2022.xlsx")
+```
+
+```{r, warning= FALSE}
+ggplot(df, aes(x = Avg_Residuals, y = DECI_V24)) + geom_point() + theme_minimal()
+cor(df$DECI_V24, df$Avg_Residuals, use = "complete.obs")
+```
+
+```{r, warning= FALSE}
+df$Diff_ncr <- df$V24_HCC - df$V24_HCC_NCR
+ggplot(df%>%filter(Diff_ncr > 0), aes(x = Diff_ncr, y = DECI_V24)) + geom_point() + xlim(0, 0.5) + theme_minimal()
+cor(df$DECI_V24[df$Diff_ncr > 0], df$Avg_Residuals[df$Diff_ncr > 0], use = "complete.obs")
+```
+
