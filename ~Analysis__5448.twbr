@@ -3,14 +3,11 @@
 <!-- build 20231.23.0711.1149                               -->
 <workbook original-version='18.1' source-build='2023.1.4 (20231.23.0711.1149)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
   <document-format-change-manifest>
-    <_.fcp.AccessibleZoneTabOrder.true...AccessibleZoneTabOrder />
     <_.fcp.AnimationOnByDefault.true...AnimationOnByDefault />
-    <AutoCreateAndUpdateDSDPhoneLayouts />
     <_.fcp.MarkAnimation.true...MarkAnimation />
     <_.fcp.ObjectModelEncapsulateLegacy.true...ObjectModelEncapsulateLegacy />
     <_.fcp.ObjectModelTableType.true...ObjectModelTableType />
     <_.fcp.SchemaViewerObjectModel.true...SchemaViewerObjectModel />
-    <SetMembershipControl />
     <SheetIdentifierTracking />
     <SortTagCleanup />
     <WindowsPersistSimpleIdentifiers />
@@ -666,9 +663,19 @@
       <aliases enabled='yes' />
       <column datatype='string' name='[:Measure Names]' role='dimension' type='nominal'>
         <aliases>
-          <alias key='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_dual:qk]&quot;' value='Percent Dual' />
-          <alias key='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_female:qk]&quot;' value='Percent Female' />
-          <alias key='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_male:qk]&quot;' value='Percent Male' />
+          <alias key='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:DECI_V24:qk]&quot;' value='DECI' />
+          <alias key='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:part_C_star_rating:qk]&quot;' value='Part C Star Rating' />
+          <alias key='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:pct_bene_dsnp:qk]&quot;' value='DSNP (%)' />
+          <alias key='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:total_monthly_premium:qk]&quot;' value='Total Monthly Premium' />
+          <alias key='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_dual:qk]&quot;' value='Dual (%)' />
+          <alias key='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_female:qk]&quot;' value='Female (%)' />
+          <alias key='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_male:qk]&quot;' value='Male (%)' />
+          <alias key='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_asian:qk]&quot;' value='Asian (%)' />
+          <alias key='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_black:qk]&quot;' value='Black (%)' />
+          <alias key='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_hispanic:qk]&quot;' value='Hispanic (%)' />
+          <alias key='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_natve_amin:qk]&quot;' value='Native American (%)' />
+          <alias key='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_white:qk]&quot;' value='White (%)' />
+          <alias key='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[sum:enrollment:qk]&quot;' value='Enrollment' />
         </aliases>
       </column>
       <column caption='Avg ACG' datatype='real' default-format='n#,##0.00;-#,##0.00' name='[Avg_ACG]' role='measure' type='quantitative' />
@@ -721,6 +728,7 @@
       <column caption='HCC NCR' datatype='real' name='[V24_HCC_NCR]' role='measure' type='quantitative' />
       <column caption='HCC NHRA' datatype='real' name='[V24_HCC_NHRA]' role='measure' type='quantitative' />
       <_.fcp.ObjectModelTableType.true...column caption='Sheet1' datatype='table' name='[__tableau_internal_object_id__].[Sheet1_1CC4125F2A2346FE9B19F742CB6D70BA]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[enrollment]' role='measure' type='quantitative' />
       <column datatype='real' default-format='n#,##0.00;-#,##0.00' name='[part_C_star_rating]' role='measure' type='quantitative' />
       <column datatype='real' default-format='p0.00%' name='[pct_bene_dsnp]' role='measure' type='quantitative' />
       <column datatype='real' default-format='c&quot;$&quot;#,##0;(&quot;$&quot;#,##0)' name='[total_monthly_premium]' role='measure' type='quantitative' />
@@ -742,9 +750,17 @@
       <column-instance column='[HadCR_InClaims]' derivation='Avg' name='[avg:HadCR_InClaims:qk]' pivot='key' type='quantitative' />
       <column-instance column='[Prop Of Benes with CRs ctr level (copy)_372109925815971841]' derivation='Avg' name='[avg:Prop Of Benes with CRs ctr level (copy)_372109925815971841:qk]' pivot='key' type='quantitative' />
       <column-instance column='[V24_HCC]' derivation='Avg' name='[avg:V24_HCC:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[part_C_star_rating]' derivation='Avg' name='[avg:part_C_star_rating:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[pct_bene_dsnp]' derivation='Avg' name='[avg:pct_bene_dsnp:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[total_monthly_premium]' derivation='Avg' name='[avg:total_monthly_premium:qk]' pivot='key' type='quantitative' />
       <column-instance column='[wt_pct_dual]' derivation='Avg' name='[avg:wt_pct_dual:qk]' pivot='key' type='quantitative' />
       <column-instance column='[wt_pct_female]' derivation='Avg' name='[avg:wt_pct_female:qk]' pivot='key' type='quantitative' />
       <column-instance column='[wt_pct_male]' derivation='Avg' name='[avg:wt_pct_male:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[wt_pct_race_ethncty_asian]' derivation='Avg' name='[avg:wt_pct_race_ethncty_asian:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[wt_pct_race_ethncty_black]' derivation='Avg' name='[avg:wt_pct_race_ethncty_black:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[wt_pct_race_ethncty_hispanic]' derivation='Avg' name='[avg:wt_pct_race_ethncty_hispanic:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[wt_pct_race_ethncty_natve_amin]' derivation='Avg' name='[avg:wt_pct_race_ethncty_natve_amin:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[wt_pct_race_ethncty_white]' derivation='Avg' name='[avg:wt_pct_race_ethncty_white:qk]' pivot='key' type='quantitative' />
       <column-instance column='[Contract_Number]' derivation='None' name='[none:Contract_Number:nk]' pivot='key' type='nominal' />
       <column-instance column='[Parent_Organization]' derivation='None' name='[none:Parent_Organization:nk]' pivot='key' type='nominal' />
       <column-instance column='[Software]' derivation='None' name='[none:Software:nk]' pivot='key' type='nominal' />
@@ -764,6 +780,7 @@
       <column-instance column='[V24_HCC]' derivation='Sum' name='[sum:V24_HCC:qk]' pivot='key' type='quantitative' />
       <column-instance column='[V24_HCC_NCR]' derivation='Sum' name='[sum:V24_HCC_NCR:qk]' pivot='key' type='quantitative' />
       <column-instance column='[V24_HCC_NHRA]' derivation='Sum' name='[sum:V24_HCC_NHRA:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[enrollment]' derivation='Sum' name='[sum:enrollment:qk]' pivot='key' type='quantitative' />
       <layout _.fcp.SchemaViewerObjectModel.false...dim-percentage='0.5' _.fcp.SchemaViewerObjectModel.false...measure-percentage='0.4' dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
       <style>
         <style-rule element='mark'>
@@ -5292,6 +5309,10 @@
       <semantic-values>
         <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
       </semantic-values>
+      <filter class='quantitative' column='[enrollment]' filter-group='2' included-values='in-range'>
+        <min>1000</min>
+        <max>2405992</max>
+      </filter>
       <_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
         <objects>
           <object caption='Sheet1' id='Sheet1_1CC4125F2A2346FE9B19F742CB6D70BA'>
@@ -5747,8 +5768,8 @@
         </view>
         <style>
           <style-rule element='axis'>
-            <encoding attr='space' class='0' field='[federated.0dzjwdn1t1iba61cw82e61umw6be].[sum:DECI_V24:qk]' field-type='quantitative' max='3.0' min='0.0' range-type='fixed' scope='cols' type='space' />
-            <encoding attr='space' class='0' field='[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:Avg_Residuals:qk]' field-type='quantitative' max='2.0' min='-1.5' range-type='fixed' scope='rows' type='space' />
+            <encoding attr='space' class='0' field='[federated.0dzjwdn1t1iba61cw82e61umw6be].[sum:DECI_V24:qk]' field-type='quantitative' max='2.0' min='0.0' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:Avg_Residuals:qk]' field-type='quantitative' max='1.0' min='-1.5' range-type='fixed' scope='rows' type='space' />
             <format attr='title' class='0' field='[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:Avg_Residuals:qk]' scope='rows' value='Residuals' />
           </style-rule>
           <style-rule element='label'>
@@ -6019,7 +6040,7 @@
         </view>
         <style>
           <style-rule element='axis'>
-            <encoding attr='space' class='0' field='[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:Calculation_633318704116600837:qk]' field-type='quantitative' max='0.54414246377286923' min='-0.028640267750578392' range-type='fixed' scope='rows' type='space' />
+            <encoding attr='space' class='0' field='[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:Calculation_633318704116600837:qk]' field-type='quantitative' max='0.61049499994896284' min='0.1' range-type='fixed' scope='rows' type='space' />
             <format attr='title' class='0' field='[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:Calculation_633318704116600837:qk]' scope='rows' value='Proportion of beneficiaries with Chart Reviews' />
             <format attr='title' class='0' field='[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:Prop Of Benes with CRs ctr level (copy)_372109925815971841:qk]' scope='rows' value='Proportion of beneficiaries with Health Risk Assessments' />
           </style-rule>
@@ -6135,10 +6156,81 @@
         </panes>
         <rows>[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:DECI_V24:qk]</rows>
         <cols>[federated.0dzjwdn1t1iba61cw82e61umw6be].[none:Year:nk]</cols>
+        <annotations>
+          <annotation class='point' id='0' mark-position='1' pullback='12' text-width='64'>
+            <formatted-text>
+              <run bold='true' fontalignment='1' fontcolor='#000000'>v24</run>
+            </formatted-text>
+            <point>
+              <visual-coordinate class='mark'>
+                <tuple-reference>
+                  <tuple-descriptor>
+                    <pane-descriptor>
+                      <x-fields>
+                        <field>[federated.0dzjwdn1t1iba61cw82e61umw6be].[none:Year:nk]</field>
+                      </x-fields>
+                      <y-fields>
+                        <field>[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:DECI_V24:qk]</field>
+                      </y-fields>
+                    </pane-descriptor>
+                    <columns>
+                      <field>[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:DECI_V24:qk]</field>
+                      <field>[federated.0dzjwdn1t1iba61cw82e61umw6be].[none:Software:nk]</field>
+                      <field>[federated.0dzjwdn1t1iba61cw82e61umw6be].[none:Year:nk]</field>
+                    </columns>
+                  </tuple-descriptor>
+                  <tuple>
+                    <value>1.1606480505795573</value>
+                    <value>&quot;v24&quot;</value>
+                    <value>&quot;2023&quot;</value>
+                  </tuple>
+                </tuple-reference>
+              </visual-coordinate>
+            </point>
+            <body x='-86' y='-44' />
+          </annotation>
+          <annotation class='point' id='1' mark-position='1' pullback='12' text-width='75'>
+            <formatted-text>
+              <run bold='true' fontcolor='#000000'>v28</run>
+            </formatted-text>
+            <point>
+              <visual-coordinate class='mark'>
+                <tuple-reference>
+                  <tuple-descriptor>
+                    <pane-descriptor>
+                      <x-fields>
+                        <field>[federated.0dzjwdn1t1iba61cw82e61umw6be].[none:Year:nk]</field>
+                      </x-fields>
+                      <y-fields>
+                        <field>[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:DECI_V24:qk]</field>
+                      </y-fields>
+                    </pane-descriptor>
+                    <columns>
+                      <field>[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:DECI_V24:qk]</field>
+                      <field>[federated.0dzjwdn1t1iba61cw82e61umw6be].[none:Software:nk]</field>
+                      <field>[federated.0dzjwdn1t1iba61cw82e61umw6be].[none:Year:nk]</field>
+                    </columns>
+                  </tuple-descriptor>
+                  <tuple>
+                    <value>1.1064488935721817</value>
+                    <value>&quot;v28&quot;</value>
+                    <value>&quot;2023&quot;</value>
+                  </tuple>
+                </tuple-reference>
+              </visual-coordinate>
+            </point>
+            <body x='-10' y='56' />
+          </annotation>
+        </annotations>
       </table>
       <simple-id uuid='{44CEF78E-6F73-45AD-81B4-3CF7164193AD}' />
     </worksheet>
     <worksheet name='Quartile'>
+      <layout-options>
+        <title>
+          <formatted-text />
+        </title>
+      </layout-options>
       <table>
         <view>
           <datasources>
@@ -6186,11 +6278,11 @@
               <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_dual:qk]&quot;' />
               <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_female:qk]&quot;' />
               <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_male:qk]&quot;' />
-              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_asian:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_white:qk]&quot;' />
               <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_black:qk]&quot;' />
               <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_hispanic:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_asian:qk]&quot;' />
               <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_natve_amin:qk]&quot;' />
-              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_white:qk]&quot;' />
               <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:pct_bene_dsnp:qk]&quot;' />
               <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:part_C_star_rating:qk]&quot;' />
               <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:total_monthly_premium:qk]&quot;' />
@@ -6203,11 +6295,11 @@
               <bucket>&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_dual:qk]&quot;</bucket>
               <bucket>&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_female:qk]&quot;</bucket>
               <bucket>&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_male:qk]&quot;</bucket>
-              <bucket>&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_asian:qk]&quot;</bucket>
+              <bucket>&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_white:qk]&quot;</bucket>
               <bucket>&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_black:qk]&quot;</bucket>
               <bucket>&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_hispanic:qk]&quot;</bucket>
+              <bucket>&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_asian:qk]&quot;</bucket>
               <bucket>&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_natve_amin:qk]&quot;</bucket>
-              <bucket>&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:wt_pct_race_ethncty_white:qk]&quot;</bucket>
               <bucket>&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:pct_bene_dsnp:qk]&quot;</bucket>
               <bucket>&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:part_C_star_rating:qk]&quot;</bucket>
               <bucket>&quot;[federated.0dzjwdn1t1iba61cw82e61umw6be].[avg:total_monthly_premium:qk]&quot;</bucket>
@@ -6236,6 +6328,9 @@
             <format attr='width' field='[federated.0dzjwdn1t1iba61cw82e61umw6be].[:Measure Names]' value='280' />
             <format attr='height' field='[federated.0dzjwdn1t1iba61cw82e61umw6be].[none:DECI - decile (10 groups) (copy)_372109925809487872:ok]' value='36' />
           </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
         </style>
         <panes>
           <pane selection-relaxation-option='selection-relaxation-allow'>
@@ -6263,102 +6358,6 @@
       <simple-id uuid='{D63F9B38-8C75-4672-B65F-FA0997D3111B}' />
     </worksheet>
   </worksheets>
-  <dashboards>
-    <dashboard _.fcp.AccessibleZoneTabOrder.true...enable-sort-zone-taborder='true' name='Dashboard 2'>
-      <style />
-      <size sizing-mode='automatic' />
-      <zones />
-      <devicelayouts>
-        <devicelayout auto-generated='true' name='Phone'>
-          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
-          <zones>
-            <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
-              <zone h='98230' id='3' param='vert' type-v2='layout-flow' w='99064' x='468' y='885' />
-              <zone-style>
-                <format attr='border-color' value='#000000' />
-                <format attr='border-style' value='none' />
-                <format attr='border-width' value='0' />
-                <format attr='margin' value='8' />
-              </zone-style>
-            </zone>
-          </zones>
-        </devicelayout>
-      </devicelayouts>
-      <simple-id uuid='{744FDA42-1CE4-4F23-B463-178335DD7069}' />
-    </dashboard>
-    <dashboard _.fcp.AccessibleZoneTabOrder.true...enable-sort-zone-taborder='true' name='Trends in DECI by v24 v28 over time'>
-      <style />
-      <size sizing-mode='automatic' />
-      <zones>
-        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
-          <zone h='98230' id='7' param='horz' type-v2='layout-flow' w='99064' x='468' y='885'>
-            <zone h='98230' id='5' type-v2='layout-basic' w='89702' x='468' y='885'>
-              <zone h='98230' id='3' name='DECI over time' w='89702' x='468' y='885'>
-                <zone-style>
-                  <format attr='border-color' value='#000000' />
-                  <format attr='border-style' value='none' />
-                  <format attr='border-width' value='0' />
-                  <format attr='margin' value='4' />
-                </zone-style>
-              </zone>
-            </zone>
-            <zone fixed-size='160' h='98230' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='9362' x='90170' y='885'>
-              <zone h='7301' id='8' name='DECI over time' pane-specification-id='0' param='[federated.0dzjwdn1t1iba61cw82e61umw6be].[none:Software:nk]' type-v2='color' w='9362' x='90170' y='885'>
-                <zone-style>
-                  <format attr='border-color' value='#000000' />
-                  <format attr='border-style' value='none' />
-                  <format attr='border-width' value='0' />
-                  <format attr='margin' value='4' />
-                </zone-style>
-              </zone>
-            </zone>
-          </zone>
-          <zone-style>
-            <format attr='border-color' value='#000000' />
-            <format attr='border-style' value='none' />
-            <format attr='border-width' value='0' />
-            <format attr='margin' value='8' />
-          </zone-style>
-        </zone>
-      </zones>
-      <devicelayouts>
-        <devicelayout auto-generated='true' name='Phone'>
-          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
-          <zones>
-            <zone h='100000' id='18' type-v2='layout-basic' w='100000' x='0' y='0'>
-              <zone h='98230' id='17' param='vert' type-v2='layout-flow' w='99064' x='468' y='885'>
-                <zone fixed-size='280' h='98230' id='3' is-fixed='true' name='DECI over time' w='89702' x='468' y='885'>
-                  <zone-style>
-                    <format attr='border-color' value='#000000' />
-                    <format attr='border-style' value='none' />
-                    <format attr='border-width' value='0' />
-                    <format attr='margin' value='4' />
-                    <format attr='padding' value='0' />
-                  </zone-style>
-                </zone>
-                <zone h='7301' id='8' name='DECI over time' pane-specification-id='0' param='[federated.0dzjwdn1t1iba61cw82e61umw6be].[none:Software:nk]' type-v2='color' w='9362' x='90170' y='885'>
-                  <zone-style>
-                    <format attr='border-color' value='#000000' />
-                    <format attr='border-style' value='none' />
-                    <format attr='border-width' value='0' />
-                    <format attr='margin' value='4' />
-                    <format attr='padding' value='0' />
-                  </zone-style>
-                </zone>
-              </zone>
-              <zone-style>
-                <format attr='border-color' value='#000000' />
-                <format attr='border-style' value='none' />
-                <format attr='border-width' value='0' />
-                <format attr='margin' value='8' />
-              </zone-style>
-            </zone>
-          </zones>
-        </devicelayout>
-      </devicelayouts>
-      <simple-id uuid='{9A1434FD-50BE-4D6F-A5B1-F64C2D3D6AEB}' />
-    </dashboard>
-  </dashboards>
   <windows source-height='30'>
     <window class='worksheet' name='DECI over time'>
       <cards>
@@ -6378,11 +6377,6 @@
           </strip>
           <strip size='31'>
             <card type='title' />
-          </strip>
-        </edge>
-        <edge name='right'>
-          <strip size='160'>
-            <card pane-specification-id='0' param='[federated.0dzjwdn1t1iba61cw82e61umw6be].[none:Software:nk]' type='color' />
           </strip>
         </edge>
       </cards>
@@ -6409,11 +6403,6 @@
           </strip>
           <strip size='31'>
             <card type='title' />
-          </strip>
-        </edge>
-        <edge name='right'>
-          <strip size='160'>
-            <card pane-specification-id='1' param='[federated.0dzjwdn1t1iba61cw82e61umw6be].[none:Software:nk]' type='color' />
           </strip>
         </edge>
       </cards>
@@ -6474,7 +6463,7 @@
       </viewpoint>
       <simple-id uuid='{2175257C-98AC-4F5D-B9D5-4E1E2B22A728}' />
     </window>
-    <window class='worksheet' name='DECI decile by Prop of CR &amp; HRA'>
+    <window class='worksheet' maximized='true' name='DECI decile by Prop of CR &amp; HRA'>
       <cards>
         <edge name='left'>
           <strip size='160'>
@@ -6526,7 +6515,7 @@
       </viewpoint>
       <simple-id uuid='{11A49FE8-AAB9-4A9D-BF1C-F60365E43D4D}' />
     </window>
-    <window class='worksheet' maximized='true' name='Quartile'>
+    <window class='worksheet' name='Quartile'>
       <cards>
         <edge name='left'>
           <strip size='160'>
@@ -6549,20 +6538,6 @@
         </edge>
       </cards>
       <simple-id uuid='{937BC021-41DF-4904-A91B-3BBB8E89B7D5}' />
-    </window>
-    <window class='dashboard' name='Trends in DECI by v24 v28 over time'>
-      <viewpoints>
-        <viewpoint name='DECI over time'>
-          <zoom type='entire-view' />
-        </viewpoint>
-      </viewpoints>
-      <active id='-1' />
-      <simple-id uuid='{3515D286-D731-4AF1-A259-B742E5EB84B9}' />
-    </window>
-    <window class='dashboard' name='Dashboard 2'>
-      <viewpoints />
-      <active id='-1' />
-      <simple-id uuid='{9B40E1A4-368B-42B0-A304-091896EAE96B}' />
     </window>
   </windows>
 </workbook>
