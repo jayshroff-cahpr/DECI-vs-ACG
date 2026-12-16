@@ -16,7 +16,7 @@ libname proj 'P:\avma1\j10s\HCCs MA vs TM';
    - HKEBI1 ... HKEBI12 shortened to HKEBI1-HKEBI12 (no change in what is kept)
    - New enrollees removed*/
 data mbsf_combined (KEEP = bene_id_18900 HKEBI1 HKEBI2 HKEBI3 HKEBI4 HKEBI5 HKEBI6 HKEBI7 HKEBI8 HKEBI9 HKEBI10 HKEBI11 HKEBI12 HKESRD HKCU_HSPC_STAYS HKDUAL1-HKDUAL12 
-HKHMO1-HKHMO12 hkcuren Hkdob HKCOVST hkpct5or20 Year hkccontr06 hkrtrace hksex); /*Including contract month 6 instead of 1 - 10/01/2026*/
+HKHMO1-HKHMO12 hkcuren Hkdob HKCOVST hkpct5or20 Year hkccontr06 hkrtrace hksex hkstate); /*Including contract month 6 instead of 1 - 10/01/2026*/
 set claims.hk100ann_bid_&yr.;
 if (hkebi1 in ('C', '3') and hkebi2 in ('C', '3') and hkebi3 in ('C', '3') and hkebi4 in ('C', '3') and hkebi5 in ('C', '3') and hkebi6 in ('C', '3') and hkebi7 in ('C', '3')
 and hkebi8 in ('C', '3') and hkebi9 in ('C', '3') and hkebi10 in ('C', '3') and hkebi11 in ('C', '3') and hkebi12 in ('C', '3')) 
@@ -157,7 +157,7 @@ run;
 *keeping the dual variable also only for the 6th month;
 proc sql;
 create table HCC_MA_Cohort_1 as
-select distinct a.*, b.hkcuren, b.hkdual6, b.MA, b.Contract_Number,
+select distinct a.*, b.hkcuren, b.hkdual6, b.MA, b.Contract_Number, b.hkstate,
 b.Month1,b.Month2,b.Month3,b.Month4,b.Month5,b.Month6,b.Month7,b.Month8,b.Month9,b.Month10,b.Month11,b.Month12
 from HCC_MA_Cohort a inner join mbsf_combined_1 b on (a.bene_id_18900=b.bene_id_18900 and a.year=b.year)
 where b.MA = 1;
@@ -1229,7 +1229,7 @@ quit;
    The join to MA_TotalPayments_Final_1 and the Months_MA > 5 filter are removed. */
 proc sql;
 create table MA_Numerator_w_Contract as
-select bene_id_18900, Contract_Number, Group, Avg_FinalScore
+select bene_id_18900, Contract_Number, Group, hkstate, Avg_FinalScore
 from Merge_final_HCC_Score
 where Contract_Number not in ("", "N", "0") and Avg_FinalScore ne .;
 quit;
@@ -1296,15 +1296,29 @@ else if PartialDual = 1 then DualCat = "Partial Dual";
 else if NonDual = 1 then DualCat = "Non Dual";
 run;
 
+
+ods select all;
+ods output ParameterEstimates = V28_ACG_GLM_Coefs_&yr.;
+
 proc glm data=Add_ACG_Scores_1;
-  class DualCat;
-  model Avg_FinalScore  = unsc_totalcost_risk DualCat*F0_34 DualCat*F35_44 DualCat*F45_54 DualCat*F55_59 DualCat*F60_64 DualCat*F65_69 DualCat*F70_74 DualCat*F75_79 DualCat*F80_84 
-DualCat*F85_89 DualCat*F90_94 DualCat*F95_GT DualCat*M0_34 DualCat*M35_44 DualCat*M45_54 DualCat*M55_59 DualCat*M60_64 DualCat*M65_69 DualCat*M70_74 DualCat*M75_79 
-DualCat*M80_84 DualCat*M85_89 DualCat*M90_94 DualCat*M95_GT;
+  class DualCat hkstate;
+  model Avg_FinalScore = unsc_totalcost_risk hkstate
+        DualCat*F0_34 DualCat*F35_44 DualCat*F45_54 DualCat*F55_59 DualCat*F60_64
+        DualCat*F65_69 DualCat*F70_74 DualCat*F75_79 DualCat*F80_84 DualCat*F85_89
+        DualCat*F90_94 DualCat*F95_GT DualCat*M0_34 DualCat*M35_44 DualCat*M45_54
+        DualCat*M55_59 DualCat*M60_64 DualCat*M65_69 DualCat*M70_74 DualCat*M75_79
+        DualCat*M80_84 DualCat*M85_89 DualCat*M90_94 DualCat*M95_GT / solution;
   output out=Add_ACG_Scores_W_glm predicted=y_hcc residual=resid;
 run;
 quit;
 
+
+proc export data=V28_ACG_GLM_Coefs_&yr.
+    outfile="P:\avma2\j10s\Association between DECI & Upcoding\DECI-vs-ACG\Exhibit Outputs\Coefficients\V28_ACG_GLM_Coefs_&yr..xlsx"
+    dbms=xlsx
+    replace;
+    sheet="Coefficients";
+run;
 
 **New code to group deci by the contract and enrollment group level;
 
@@ -1331,7 +1345,7 @@ sum(HadCR) as HadCR,
 sum(HadCR_InClaims) as HadCR_InClaims,
 sum(HadHRA) as HadHRA,
 sum(HadHRA_InClaims) as HadHRA_InClaims,
-round(sum(unsc_totalcost_risk)/count(unsc_totalcost_risk),.001) as Avg_ACG,
+round(mean(unsc_totalcost_risk), 0.001) as Avg_ACG,
 round(sum(y_hcc)/count(y_hcc),.001) as Avg_PredictedHCC,
 round(sum(resid)/count(resid),.001) as Avg_Residuals
 from Add_ACG_Scores_W_glm
@@ -1400,13 +1414,48 @@ from Contract_level_Merged a left join ParentOrganizations_&yr. b on a.Contract_
 quit;
 
 
-proc export data=work.Contract_level_Merged_2
-    outfile="P:\avma2\j10s\Association between DECI & Upcoding\Final Files\v28_Final_Contract_&yr..xlsx"
-    dbms=xlsx replace;
+
+
+
+***Calculating Average ACG scores for TM and adding average for a year (one value) to the main dataset;
+proc sql;
+create table ACG_TM_Avg_&yr. as
+select distinct a.bene_id_18900, b.unsc_totalcost_risk
+from Merge_final_HCC_Score_TM a inner join ACG_&yr. b on a.bene_id_18900=b.bene_id_18900;
+quit;
+
+
+
+%global intercept V28_TM_ACG_Score_&yr.;
+***Adding a TM macro for FFS numerator national average for the year;
+proc means data= ACG_TM_Avg_&yr. noprint;
+var unsc_totalcost_risk;
+output out = mean_TM_ACG_Score mean = TM_ACG_Score;
+run;
+
+/* Step 2: Store the mean value in a macro variable using PROC SQL */
+proc sql noprint;
+    select TM_ACG_Score into :V28_TM_ACG_Score_&yr. trimmed
+    from mean_TM_ACG_Score;
+quit;
+
+
+%PUT &&V28_TM_ACG_Score_&yr..;
+
+data Contract_level_Merged_3;
+set Contract_level_Merged_2;
+TM_ACG = &&V28_TM_ACG_Score_&yr..;
 run;
 
 
+
+
+proc export data=work.Contract_level_Merged_3
+    outfile="P:\avma2\j10s\Association between DECI & Upcoding\DECI-vs-ACG\Final Files\v28_Final_Contract_&yr..xlsx"
+    dbms=xlsx replace;
+run;
 %mend;
+
 %AllYears (yr = 2016);
 %AllYears (yr = 2017);
 %AllYears (yr = 2018);
@@ -1426,7 +1475,7 @@ run;
 
     %do yr = &start %to &end;
 
-        proc import datafile="P:\avma2\j10s\Association between DECI & Upcoding\Final Files\v28_Final_Contract_&yr..xlsx"
+        proc import datafile="P:\avma2\j10s\Association between DECI & Upcoding\DECI-vs-ACG\Final Files\v28_Final_Contract_&yr..xlsx"
             out=v28_Final_Contract_&yr.
             dbms=xlsx
             replace;
@@ -1472,15 +1521,41 @@ run;
 proc sql;
 create table Merge_Ma_Characteristics as
 select distinct a.*, b.wt_pct_male, b.wt_pct_female, b.wt_pct_dual, b.wt_pct_race_ethncty_white, b.wt_pct_race_ethncty_black, b.wt_pct_race_ethncty_hispanic, 
-b.wt_pct_race_ethncty_unk_othr, b.wt_pct_race_ethncty_asian, b.wt_pct_race_ethncty_natve_amin, b.pct_bene_dsnp, b.total_monthly_premium, b.overall_star_rating, b.part_C_star_rating
+b.wt_pct_race_ethncty_unk_othr, b.wt_pct_race_ethncty_asian, b.wt_pct_race_ethncty_natve_amin, b.pct_bene_dsnp, b.total_monthly_premium, b.overall_star_rating, b.part_C_star_rating,
+b.num_zero_c_premium_plan, b.num_zero_cd_premium_plan
 from AllYears_ContractDECI a left join MA_Focus b on a.Contract_Number=b.contract_id and a.Year=b.Year
 order by a.Year, a.Contract_Number;
 quit;
 
+*Merge in number of contracts that are fully hmo;
+proc import datafile = 'P:\avma2\j10s\Association between DECI & Upcoding\DECI-vs-ACG\contract_hmo_enrollment_2016_2023.csv'
+out = HMO_Enrollment
+dbms = csv;
+run;
+
+proc sql;
+create table Add_HMO_Enrollment as
+select distinct a.*, b.Percent_HMO
+from Merge_Ma_Characteristics a left join HMO_Enrollment b on a.Contract_Number=b.Contract and a.Year=b.Year;
+quit;
 
 
-proc export data=work.Merge_Ma_Characteristics
-    outfile="P:\avma2\j10s\Association between DECI & Upcoding\Final Files\v28_Final_Contract_AllYears.xlsx"
+****Add in the contract level file from Medicode just for 2023;
+proc import datafile = 'P:\avma1\j10s\HCCs MA vs TM\Medicode-2023-repo\Revised datasets\v28_Final_Contract.xlsx'
+out = Medicode_2023
+dbms = xlsx;
+run;
+
+
+proc sql;
+create table MergeInPMPM as
+select distinct a.*, b.WeightedPMPM, b.DECI_Adjusted_PMPM_Minus_5_9_
+from Add_HMO_Enrollment a left join Medicode_2023 b on a.Contract_Number=b.Contract_Number and a.Year=b.Year
+order by a.Year, a.Contract_Number;
+quit;
+
+proc export data=work.MergeInPMPM
+    outfile="P:\avma2\j10s\Association between DECI & Upcoding\DECI-vs-ACG\Final Files\v28_Final_Contract_AllYears.xlsx"
     dbms=xlsx replace;
 run;
 

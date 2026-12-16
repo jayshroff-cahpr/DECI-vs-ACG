@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg width="158.221mm" height="102.658mm"
+<svg width="205.581mm" height="83.8729mm"
  xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  version="1.2" baseProfile="tiny">
 <title>Quartile DECI characteristics</title>
 <desc>Rendered by Tableau</desc>
@@ -11,7 +11,7 @@
 <g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
 font-family="Benton Sans Book" font-size="13.3333" font-weight="400" font-style="normal" 
 >
-<rect x="0" y="0" width="598" height="388"/>
+<rect x="0" y="0" width="777" height="317"/>
 </g>
 </g>
 
@@ -19,12 +19,12 @@ font-family="Benton Sans Book" font-size="13.3333" font-weight="400" font-style=
 <g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
 font-family="Benton Sans Book" font-size="13.3333" font-weight="400" font-style="normal" 
 >
-<rect x="0" y="15" width="596" height="296"/>
+<rect x="0" y="0" width="776" height="316"/>
 </g>
 </g>
 
 <clipPath id ="clip1" >
-<rect x="0" y="15" height="296" width="596" transform="matrix(1,0,0,1,0,0)" />
+<rect x="0" y="0" height="316" width="776" transform="matrix(1,0,0,1,0,0)" />
 </clipPath>
 <g  clip-path="url(#clip1)" 
 >
@@ -42,11 +42,11 @@ font-family="Benton Sans Book" font-size="13.3333" font-weight="400" font-style=
 </g>
 
 <clipPath id ="clip2" >
-<rect x="-1" y="-1" height="38" width="318" transform="matrix(1,0,0,1,280,15)" />
+<rect x="-1" y="-1" height="38" width="498" transform="matrix(1,0,0,1,280,0)" />
 </clipPath>
 <g  clip-path="url(#clip2)" 
 >
-<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,15)"
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,0)"
 font-family="Benton Sans Book" font-size="13.3333" font-weight="400" font-style="normal" 
 >
 </g>
@@ -54,57 +54,57 @@ font-family="Benton Sans Book" font-size="13.3333" font-weight="400" font-style=
 
 <g  clip-path="url(#clip2)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,15)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,0)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="68.3281" y="22" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="113.328" y="22" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >1</text>
 </g>
 </g>
 
 <g  clip-path="url(#clip2)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,15)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,0)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="147.328" y="22" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="237.328" y="22" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >2</text>
 </g>
 </g>
 
 <g  clip-path="url(#clip2)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,15)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,0)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="226.328" y="22" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="361.328" y="22" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >3</text>
 </g>
 </g>
 
 <g  clip-path="url(#clip2)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,15)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,0)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="305.328" y="22" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="485.328" y="22" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >4</text>
 </g>
 </g>
 
 <g >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,15)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,0)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip3" >
-<rect x="-1" y="-1" height="262" width="282" transform="matrix(1,0,0,1,0,51)" />
+<rect x="-1" y="-1" height="282" width="282" transform="matrix(1,0,0,1,0,36)" />
 </clipPath>
 <g  clip-path="url(#clip3)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -112,7 +112,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="6" y="14" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
@@ -122,7 +122,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,51)"
+<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <rect x="0" y="20" width="280" height="20"/>
@@ -131,7 +131,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="6" y="34" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
@@ -141,7 +141,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="6" y="54" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
@@ -151,7 +151,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,51)"
+<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <rect x="0" y="60" width="280" height="20"/>
@@ -160,7 +160,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="6" y="74" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
@@ -170,7 +170,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="6" y="94" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
@@ -180,7 +180,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,51)"
+<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <rect x="0" y="100" width="280" height="20"/>
@@ -189,7 +189,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="6" y="114" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
@@ -199,7 +199,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="6" y="134" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
@@ -209,7 +209,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,51)"
+<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <rect x="0" y="140" width="280" height="20"/>
@@ -218,7 +218,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="6" y="154" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
@@ -228,7 +228,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="6" y="174" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
@@ -238,7 +238,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,51)"
+<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <rect x="0" y="180" width="280" height="20"/>
@@ -247,7 +247,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="6" y="194" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
@@ -257,7 +257,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="6" y="214" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
@@ -267,7 +267,7 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,51)"
+<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <rect x="0" y="220" width="280" height="20"/>
@@ -276,36 +276,55 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="6" y="234" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >Total Monthly Premium</text>
+ >Number of zero premium plans</text>
 </g>
 </g>
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="6" y="254" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >Percent of HMO contracts</text>
+</g>
+</g>
+
+<g  clip-path="url(#clip3)" 
+>
+<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="0" y="260" width="280" height="20"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip3)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="6" y="274" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >Enrollment</text>
 </g>
 </g>
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 <polyline fill="none" vector-effect="none" points="280,0 0,0 " />
-<polyline fill="none" vector-effect="none" points="280,260 0,260 " />
+<polyline fill="none" vector-effect="none" points="280,280 0,280 " />
 </g>
 </g>
 
 <g >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -313,29 +332,29 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip3)" 
 >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip4" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip4)" 
 >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip5" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip5)" 
 >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -343,28 +362,28 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip5)" 
 >
-<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,51)"
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<rect x="0" y="0" width="317" height="261"/>
+<rect x="0" y="0" width="497" height="281"/>
 </g>
 </g>
 
 <g  clip-path="url(#clip5)" 
 >
-<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,51)"
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<rect x="0" y="0" width="317" height="261"/>
+<rect x="0" y="0" width="497" height="281"/>
 </g>
 </g>
 
 <clipPath id ="clip6" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip6)" 
 >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -372,52 +391,52 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip6)" 
 >
-<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,51)"
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<rect x="0" y="0" width="317" height="261"/>
+<rect x="0" y="0" width="497" height="281"/>
 </g>
 </g>
 
 <clipPath id ="clip7" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip7)" 
 >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip8" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip8)" 
 >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip9" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip9)" 
 >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip10" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip10)" 
 >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -425,139 +444,148 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip10)" 
 >
-<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,51)"
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<rect x="0" y="0" width="317" height="261"/>
+<rect x="0" y="0" width="497" height="281"/>
 </g>
 </g>
 
 <g  clip-path="url(#clip10)" 
 >
-<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,51)"
+<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<rect x="0" y="20" width="316" height="20"/>
+<rect x="0" y="20" width="496" height="20"/>
 </g>
 </g>
 
 <g  clip-path="url(#clip10)" 
 >
-<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,51)"
+<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<rect x="0" y="60" width="316" height="20"/>
+<rect x="0" y="60" width="496" height="20"/>
 </g>
 </g>
 
 <g  clip-path="url(#clip10)" 
 >
-<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,51)"
+<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<rect x="0" y="100" width="316" height="20"/>
+<rect x="0" y="100" width="496" height="20"/>
 </g>
 </g>
 
 <g  clip-path="url(#clip10)" 
 >
-<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,51)"
+<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<rect x="0" y="140" width="316" height="20"/>
+<rect x="0" y="140" width="496" height="20"/>
 </g>
 </g>
 
 <g  clip-path="url(#clip10)" 
 >
-<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,51)"
+<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<rect x="0" y="180" width="316" height="20"/>
+<rect x="0" y="180" width="496" height="20"/>
 </g>
 </g>
 
 <g  clip-path="url(#clip10)" 
 >
-<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,51)"
+<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<rect x="0" y="220" width="316" height="20"/>
+<rect x="0" y="220" width="496" height="20"/>
+</g>
+</g>
+
+<g  clip-path="url(#clip10)" 
+>
+<g fill="#f5f5f5" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="0" y="260" width="496" height="20"/>
 </g>
 </g>
 
 <clipPath id ="clip11" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip11)" 
 >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip12" >
-<rect x="0" y="0" height="260" width="316" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="280" width="496" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip12)" 
 >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip13" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip13)" 
 >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip14" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip14)" 
 >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip15" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip15)" 
 >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip16" >
-<rect x="0" y="0" height="260" width="316" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="280" width="496" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip16)" 
 >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip17" >
-<rect x="237" y="240" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="372" y="260" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip17)" 
 >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -565,20 +593,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip17)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="254" y="254" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="434" y="274" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >8,756,109</text>
 </g>
 </g>
 
 <clipPath id ="clip18" >
-<rect x="237" y="220" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="372" y="240" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip18)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -586,20 +614,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip18)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="290" y="234" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >$18</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="466" y="254" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >80%</text>
 </g>
 </g>
 
 <clipPath id ="clip19" >
-<rect x="237" y="200" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="372" y="220" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip19)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -607,20 +635,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip19)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="286" y="214" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >3.76</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="459" y="234" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >1,249</text>
 </g>
 </g>
 
 <clipPath id ="clip20" >
-<rect x="237" y="180" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="372" y="200" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip20)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -628,272 +656,272 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip20)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="268" y="194" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >39.55%</text>
-</g>
-</g>
-
-<clipPath id ="clip21" >
-<rect x="237" y="160" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
-</clipPath>
-<g  clip-path="url(#clip21)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-</g>
-</g>
-
-<g  clip-path="url(#clip21)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="276" y="174" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >0.50%</text>
-</g>
-</g>
-
-<clipPath id ="clip22" >
-<rect x="237" y="140" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
-</clipPath>
-<g  clip-path="url(#clip22)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-</g>
-</g>
-
-<g  clip-path="url(#clip22)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="276" y="154" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >3.29%</text>
-</g>
-</g>
-
-<clipPath id ="clip23" >
-<rect x="237" y="120" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
-</clipPath>
-<g  clip-path="url(#clip23)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-</g>
-</g>
-
-<g  clip-path="url(#clip23)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="268" y="134" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >18.69%</text>
-</g>
-</g>
-
-<clipPath id ="clip24" >
-<rect x="237" y="100" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
-</clipPath>
-<g  clip-path="url(#clip24)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-</g>
-</g>
-
-<g  clip-path="url(#clip24)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="268" y="114" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >21.99%</text>
-</g>
-</g>
-
-<clipPath id ="clip25" >
-<rect x="237" y="80" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
-</clipPath>
-<g  clip-path="url(#clip25)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-</g>
-</g>
-
-<g  clip-path="url(#clip25)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="268" y="94" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >54.96%</text>
-</g>
-</g>
-
-<clipPath id ="clip26" >
-<rect x="237" y="60" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
-</clipPath>
-<g  clip-path="url(#clip26)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-</g>
-</g>
-
-<g  clip-path="url(#clip26)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="268" y="74" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >42.96%</text>
-</g>
-</g>
-
-<clipPath id ="clip27" >
-<rect x="237" y="40" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
-</clipPath>
-<g  clip-path="url(#clip27)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-</g>
-</g>
-
-<g  clip-path="url(#clip27)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="268" y="54" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >57.04%</text>
-</g>
-</g>
-
-<clipPath id ="clip28" >
-<rect x="237" y="20" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
-</clipPath>
-<g  clip-path="url(#clip28)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-</g>
-</g>
-
-<g  clip-path="url(#clip28)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="268" y="34" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >55.28%</text>
-</g>
-</g>
-
-<clipPath id ="clip29" >
-<rect x="237" y="0" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
-</clipPath>
-<g  clip-path="url(#clip29)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-</g>
-</g>
-
-<g  clip-path="url(#clip29)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="279" y="14" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >1.246</text>
-</g>
-</g>
-
-<clipPath id ="clip30" >
-<rect x="158" y="240" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
-</clipPath>
-<g  clip-path="url(#clip30)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-</g>
-</g>
-
-<g  clip-path="url(#clip30)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="168" y="254" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >13,981,277</text>
-</g>
-</g>
-
-<clipPath id ="clip31" >
-<rect x="158" y="220" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
-</clipPath>
-<g  clip-path="url(#clip31)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-</g>
-</g>
-
-<g  clip-path="url(#clip31)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="211" y="234" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >$23</text>
-</g>
-</g>
-
-<clipPath id ="clip32" >
-<rect x="158" y="200" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
-</clipPath>
-<g  clip-path="url(#clip32)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-</g>
-</g>
-
-<g  clip-path="url(#clip32)" 
->
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="207" y="214" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="466" y="214" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
  >3.76</text>
 </g>
 </g>
 
+<clipPath id ="clip21" >
+<rect x="372" y="180" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
+</clipPath>
+<g  clip-path="url(#clip21)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+
+<g  clip-path="url(#clip21)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="448" y="194" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >39.55%</text>
+</g>
+</g>
+
+<clipPath id ="clip22" >
+<rect x="372" y="160" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
+</clipPath>
+<g  clip-path="url(#clip22)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+
+<g  clip-path="url(#clip22)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="456" y="174" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >0.50%</text>
+</g>
+</g>
+
+<clipPath id ="clip23" >
+<rect x="372" y="140" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
+</clipPath>
+<g  clip-path="url(#clip23)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+
+<g  clip-path="url(#clip23)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="456" y="154" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >3.29%</text>
+</g>
+</g>
+
+<clipPath id ="clip24" >
+<rect x="372" y="120" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
+</clipPath>
+<g  clip-path="url(#clip24)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+
+<g  clip-path="url(#clip24)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="448" y="134" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >18.69%</text>
+</g>
+</g>
+
+<clipPath id ="clip25" >
+<rect x="372" y="100" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
+</clipPath>
+<g  clip-path="url(#clip25)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+
+<g  clip-path="url(#clip25)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="448" y="114" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >21.99%</text>
+</g>
+</g>
+
+<clipPath id ="clip26" >
+<rect x="372" y="80" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
+</clipPath>
+<g  clip-path="url(#clip26)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+
+<g  clip-path="url(#clip26)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="448" y="94" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >54.96%</text>
+</g>
+</g>
+
+<clipPath id ="clip27" >
+<rect x="372" y="60" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
+</clipPath>
+<g  clip-path="url(#clip27)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+
+<g  clip-path="url(#clip27)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="448" y="74" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >42.96%</text>
+</g>
+</g>
+
+<clipPath id ="clip28" >
+<rect x="372" y="40" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
+</clipPath>
+<g  clip-path="url(#clip28)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+
+<g  clip-path="url(#clip28)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="448" y="54" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >57.04%</text>
+</g>
+</g>
+
+<clipPath id ="clip29" >
+<rect x="372" y="20" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
+</clipPath>
+<g  clip-path="url(#clip29)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+
+<g  clip-path="url(#clip29)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="448" y="34" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >55.28%</text>
+</g>
+</g>
+
+<clipPath id ="clip30" >
+<rect x="372" y="0" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
+</clipPath>
+<g  clip-path="url(#clip30)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+
+<g  clip-path="url(#clip30)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="459" y="14" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >1.246</text>
+</g>
+</g>
+
+<clipPath id ="clip31" >
+<rect x="248" y="260" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
+</clipPath>
+<g  clip-path="url(#clip31)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+
+<g  clip-path="url(#clip31)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="303" y="274" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >13,981,277</text>
+</g>
+</g>
+
+<clipPath id ="clip32" >
+<rect x="248" y="240" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
+</clipPath>
+<g  clip-path="url(#clip32)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+
+<g  clip-path="url(#clip32)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="342" y="254" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >66%</text>
+</g>
+</g>
+
 <clipPath id ="clip33" >
-<rect x="158" y="180" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="248" y="220" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip33)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -901,20 +929,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip33)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="189" y="194" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >20.18%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="335" y="234" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >1,565</text>
 </g>
 </g>
 
 <clipPath id ="clip34" >
-<rect x="158" y="160" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="248" y="200" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip34)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -922,20 +950,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip34)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="197" y="174" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >0.43%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="342" y="214" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >3.76</text>
 </g>
 </g>
 
 <clipPath id ="clip35" >
-<rect x="158" y="140" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="248" y="180" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip35)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -943,20 +971,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip35)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="197" y="154" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >4.76%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="324" y="194" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >20.18%</text>
 </g>
 </g>
 
 <clipPath id ="clip36" >
-<rect x="158" y="120" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="248" y="160" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip36)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -964,20 +992,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip36)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="189" y="134" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >10.43%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="332" y="174" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >0.43%</text>
 </g>
 </g>
 
 <clipPath id ="clip37" >
-<rect x="158" y="100" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="248" y="140" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip37)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -985,20 +1013,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip37)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="189" y="114" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >17.42%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="332" y="154" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >4.76%</text>
 </g>
 </g>
 
 <clipPath id ="clip38" >
-<rect x="158" y="80" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="248" y="120" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip38)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1006,20 +1034,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip38)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="189" y="94" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >66.54%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="324" y="134" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >10.43%</text>
 </g>
 </g>
 
 <clipPath id ="clip39" >
-<rect x="158" y="60" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="248" y="100" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip39)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1027,20 +1055,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip39)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="189" y="74" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >44.92%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="324" y="114" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >17.42%</text>
 </g>
 </g>
 
 <clipPath id ="clip40" >
-<rect x="158" y="40" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="248" y="80" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip40)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1048,20 +1076,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip40)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="189" y="54" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >55.08%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="324" y="94" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >66.54%</text>
 </g>
 </g>
 
 <clipPath id ="clip41" >
-<rect x="158" y="20" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="248" y="60" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip41)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1069,20 +1097,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip41)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="189" y="34" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >35.47%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="324" y="74" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >44.92%</text>
 </g>
 </g>
 
 <clipPath id ="clip42" >
-<rect x="158" y="0" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="248" y="40" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip42)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1090,20 +1118,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip42)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="200" y="14" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >1.094</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="324" y="54" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >55.08%</text>
 </g>
 </g>
 
 <clipPath id ="clip43" >
-<rect x="79" y="240" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="248" y="20" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip43)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1111,20 +1139,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip43)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="96" y="254" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >5,010,014</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="324" y="34" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >35.47%</text>
 </g>
 </g>
 
 <clipPath id ="clip44" >
-<rect x="79" y="220" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="248" y="0" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip44)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1132,20 +1160,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip44)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="132" y="234" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >$31</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="335" y="14" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >1.094</text>
 </g>
 </g>
 
 <clipPath id ="clip45" >
-<rect x="79" y="200" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="124" y="260" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip45)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1153,20 +1181,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip45)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="128" y="214" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >3.80</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="186" y="274" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >5,010,014</text>
 </g>
 </g>
 
 <clipPath id ="clip46" >
-<rect x="79" y="180" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="124" y="240" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip46)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1174,20 +1202,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip46)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="110" y="194" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >15.96%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="218" y="254" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >60%</text>
 </g>
 </g>
 
 <clipPath id ="clip47" >
-<rect x="79" y="160" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="124" y="220" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip47)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1195,20 +1223,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip47)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="118" y="174" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >0.56%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="222" y="234" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >831</text>
 </g>
 </g>
 
 <clipPath id ="clip48" >
-<rect x="79" y="140" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="124" y="200" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip48)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1216,20 +1244,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip48)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="118" y="154" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >6.71%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="218" y="214" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >3.80</text>
 </g>
 </g>
 
 <clipPath id ="clip49" >
-<rect x="79" y="120" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="124" y="180" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip49)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1237,20 +1265,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip49)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="110" y="134" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >11.42%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="200" y="194" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >15.96%</text>
 </g>
 </g>
 
 <clipPath id ="clip50" >
-<rect x="79" y="100" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="124" y="160" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip50)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1258,20 +1286,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip50)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="110" y="114" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >12.49%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="208" y="174" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >0.56%</text>
 </g>
 </g>
 
 <clipPath id ="clip51" >
-<rect x="79" y="80" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="124" y="140" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip51)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1279,20 +1307,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip51)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="110" y="94" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >68.50%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="208" y="154" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >6.71%</text>
 </g>
 </g>
 
 <clipPath id ="clip52" >
-<rect x="79" y="60" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="124" y="120" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip52)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1300,20 +1328,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip52)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="110" y="74" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >44.95%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="200" y="134" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >11.42%</text>
 </g>
 </g>
 
 <clipPath id ="clip53" >
-<rect x="79" y="40" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="124" y="100" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip53)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1321,20 +1349,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip53)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="110" y="54" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >55.05%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="200" y="114" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >12.49%</text>
 </g>
 </g>
 
 <clipPath id ="clip54" >
-<rect x="79" y="20" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="124" y="80" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip54)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1342,20 +1370,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip54)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="110" y="34" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >31.33%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="200" y="94" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >68.50%</text>
 </g>
 </g>
 
 <clipPath id ="clip55" >
-<rect x="79" y="0" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="124" y="60" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip55)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1363,20 +1391,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip55)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="121" y="14" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >1.017</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="200" y="74" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >44.95%</text>
 </g>
 </g>
 
 <clipPath id ="clip56" >
-<rect x="0" y="240" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="124" y="40" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip56)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1384,20 +1412,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip56)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="17" y="254" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >4,792,777</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="200" y="54" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >55.05%</text>
 </g>
 </g>
 
 <clipPath id ="clip57" >
-<rect x="0" y="220" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="124" y="20" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip57)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1405,20 +1433,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip57)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="53" y="234" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >$34</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="200" y="34" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >31.33%</text>
 </g>
 </g>
 
 <clipPath id ="clip58" >
-<rect x="0" y="200" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="124" y="0" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip58)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1426,20 +1454,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip58)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="49" y="214" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >3.79</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="211" y="14" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >1.017</text>
 </g>
 </g>
 
 <clipPath id ="clip59" >
-<rect x="0" y="180" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="260" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip59)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1447,20 +1475,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip59)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="39" y="194" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >9.30%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="62" y="274" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >4,792,777</text>
 </g>
 </g>
 
 <clipPath id ="clip60" >
-<rect x="0" y="160" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="240" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip60)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1468,20 +1496,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip60)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="39" y="174" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >0.86%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="94" y="254" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >59%</text>
 </g>
 </g>
 
 <clipPath id ="clip61" >
-<rect x="0" y="140" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="220" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip61)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1489,20 +1517,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip61)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="39" y="154" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >9.52%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="98" y="234" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >582</text>
 </g>
 </g>
 
 <clipPath id ="clip62" >
-<rect x="0" y="120" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="200" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip62)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1510,20 +1538,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip62)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="31" y="134" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >14.10%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="94" y="214" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >3.79</text>
 </g>
 </g>
 
 <clipPath id ="clip63" >
-<rect x="0" y="100" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="180" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip63)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1531,20 +1559,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip63)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="31" y="114" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >10.14%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="84" y="194" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >9.30%</text>
 </g>
 </g>
 
 <clipPath id ="clip64" >
-<rect x="0" y="80" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="160" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip64)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1552,20 +1580,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip64)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="31" y="94" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >67.77%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="84" y="174" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >0.86%</text>
 </g>
 </g>
 
 <clipPath id ="clip65" >
-<rect x="0" y="60" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="140" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip65)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1573,20 +1601,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip65)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="31" y="74" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >46.01%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="84" y="154" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >9.52%</text>
 </g>
 </g>
 
 <clipPath id ="clip66" >
-<rect x="0" y="40" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="120" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip66)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1594,20 +1622,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip66)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="31" y="54" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >53.99%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="76" y="134" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >14.10%</text>
 </g>
 </g>
 
 <clipPath id ="clip67" >
-<rect x="0" y="20" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="100" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip67)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1615,20 +1643,20 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip67)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="31" y="34" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >32.53%</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="76" y="114" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >10.14%</text>
 </g>
 </g>
 
 <clipPath id ="clip68" >
-<rect x="0" y="0" height="20" width="79" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="80" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip68)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
@@ -1636,297 +1664,354 @@ font-family="Arial" font-size="12" font-weight="400" font-style="normal"
 
 <g  clip-path="url(#clip68)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="42" y="14" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >0.896</text>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="76" y="94" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >67.77%</text>
 </g>
 </g>
 
 <clipPath id ="clip69" >
-<rect x="0" y="0" height="260" width="316" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="60" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip69)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
+</g>
+</g>
+
+<g  clip-path="url(#clip69)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="76" y="74" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >46.01%</text>
 </g>
 </g>
 
 <clipPath id ="clip70" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="40" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip70)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
+</g>
+</g>
+
+<g  clip-path="url(#clip70)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="76" y="54" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >53.99%</text>
 </g>
 </g>
 
 <clipPath id ="clip71" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="20" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip71)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
+</g>
+</g>
+
+<g  clip-path="url(#clip71)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="76" y="34" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >32.53%</text>
 </g>
 </g>
 
 <clipPath id ="clip72" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="20" width="124" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip72)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
+<g  clip-path="url(#clip72)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<text fill="#333333" fill-opacity="1" stroke="none" xml:space="preserve" x="87" y="14" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+ >0.896</text>
+</g>
+</g>
+
 <clipPath id ="clip73" >
-<rect x="0" y="0" height="260" width="316" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="280" width="496" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip73)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip74" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip74)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip75" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip75)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip76" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip76)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip77" >
-<rect x="0" y="0" height="260" width="316" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="280" width="496" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip77)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip78" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip78)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip79" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip79)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip80" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip80)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip81" >
-<rect x="0" y="0" height="260" width="316" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="280" width="496" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip81)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip82" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip82)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip83" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip83)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip84" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip84)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip85" >
-<rect x="0" y="0" height="260" width="316" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="280" width="496" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip85)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip86" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip86)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip87" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip87)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip88" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip88)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <clipPath id ="clip89" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="280" width="496" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip89)" 
 >
-<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-</g>
-</g>
-
-<g  clip-path="url(#clip89)" 
->
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-<polyline fill="none" vector-effect="none" points="0,0 316,0 " />
-<polyline fill="none" vector-effect="none" points="0,260 316,260 " />
 </g>
 </g>
 
 <clipPath id ="clip90" >
-<rect x="0" y="0" height="261" width="317" transform="matrix(1,0,0,1,280,51)" />
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
 </clipPath>
 <g  clip-path="url(#clip90)" 
 >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+
+<clipPath id ="clip91" >
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
+</clipPath>
+<g  clip-path="url(#clip91)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+
+<clipPath id ="clip92" >
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
+</clipPath>
+<g  clip-path="url(#clip92)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+
+<clipPath id ="clip93" >
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
+</clipPath>
+<g  clip-path="url(#clip93)" 
+>
+<g fill="none" stroke="#333333" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+
+<g  clip-path="url(#clip93)" 
+>
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
+font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="0,0 496,0 " />
+<polyline fill="none" vector-effect="none" points="0,280 496,280 " />
+</g>
+</g>
+
+<clipPath id ="clip94" >
+<rect x="0" y="0" height="281" width="497" transform="matrix(1,0,0,1,280,36)" />
+</clipPath>
+<g  clip-path="url(#clip94)" 
+>
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
 </g>
 </g>
 
 <g >
-<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,51)"
+<g fill="none" stroke="#cbcbcb" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,280,36)"
 font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
 >
-</g>
-</g>
-
-<g >
-<g fill="none" stroke="#666666" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-<text fill="#666666" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="330" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >DECI, Dual (%), Female (%), Male (%), White (%), Black (%), Hispanic (%), Asian (%), Native American (%),</text>
-</g>
-</g>
-
-<g >
-<g fill="none" stroke="#666666" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-<text fill="#666666" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="344" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >DSNP (%), Part C Star Rating, Total Monthly Premium and Enrollment broken down by DECI - quartile (4</text>
-</g>
-</g>
-
-<g >
-<g fill="none" stroke="#666666" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
-font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
->
-<text fill="#666666" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="357" font-family="Arial" font-size="12" font-weight="400" font-style="normal" 
- >groups). The data is filtered on Software and Year. The Software filter keeps v28. The Year filter keeps 2023.</text>
 </g>
 </g>
 </g>
